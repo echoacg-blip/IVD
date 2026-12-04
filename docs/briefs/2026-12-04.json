@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "collected_at": "2026-12-04T06:12:35+08:00",
+  "collected_at": "2026-12-04T19:36:43+08:00",
   "items": [
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
@@ -93,6 +93,24 @@
       "new_to_edition": false
     },
     {
+      "title": "Molecular Epidemiology, Haematological Alterations and Phylogenetic Characterization of Hepatozoon felis in Domestic Cats From Southwestern Iran, With Observations From a Naturally Infected Queen-Offspring Pair.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Vet Med Sci。作者：Bahrami S, Eftekhar N, Mosallanejad B, Jalali SM.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123148/"
+        }
+      ],
+      "url": "https://doi.org/10.1002/vms3.71319",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
       "title": "&lt;i&gt;Candida auris&lt;/i&gt; colonization or infection in the ear of four patients with chronic otitis externa: A case series and literature review.",
       "date": "2026-12-15",
       "category": "前沿科研",
@@ -111,112 +129,84 @@
       "new_to_edition": false
     },
     {
-      "title": "Neurologic Tuberculosis.",
-      "date": "2026-12-02",
+      "title": "Development and Analytical Validation of a Novel Duo Real-Time RT-qPCR Assay for the Detection of Tick-Borne Encephalitis Virus Using the AltoStar® Platform",
+      "date": "2026-12-03",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：Continuum (Minneap Minn)。作者：Davis A.。首次发表日期：2026-12-02。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43122815/"
-        }
-      ],
-      "url": "https://doi.org/10.1212/cont.0000000000001784",
-      "score": 38,
+      "summary": "作者：Combe P, Pezzi L, De Lamballerie X, Panning M, François C, Coutard B, Thirion L, Charrel RN.。首次发表日期：2026-12-03。",
+      "related": [],
+      "url": "https://doi.org/10.20944/preprints202612.0444.v1",
+      "score": 39,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
+      "new_to_edition": true
     },
     {
-      "title": "Catalogues of resistance-associated genetic variants for Mycobacterium tuberculosis surveillance: an automated computational framework. ",
-      "date": "2026-12-02",
+      "title": "Inclusion Body Hepatitis in Poultry Caused by Fowl Adenovirus Serotype 11: Etiology, Pathogenesis, Diagnosis and Control",
+      "date": "2026-12-03",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：Lancet Microbe。作者：Adlard D, Malone KM, Westhead J, Hunt M, Thai H, Colpus M, Turner RD, Omar SV, Eyre DW, Ismail N, Walker TM, Peto TEA, Crook DW, Iqbal Z, Fowler PW.。首次发表日期：2026-12-02。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43126176/"
-        }
-      ],
-      "url": "https://doi.org/10.1016/j.lanmic.2026.101585",
-      "score": 38,
+      "summary": "作者：Shabbir MZ, Shakir S, Iqbal S, Ismail A, Nagari Z, Ghazanfar R, Qasim A, Ur Rehman MA, Hameed D, Wahid A.。首次发表日期：2026-12-03。",
+      "related": [],
+      "url": "https://doi.org/10.20944/preprints202612.0393.v1",
+      "score": 39,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
+      "new_to_edition": true
     },
     {
-      "title": "Hyperglycemia promotes platelet-neutrophil crosstalk, renal thrombo-inflammation and glomerular endothelial injury. ",
-      "date": "2026-12-02",
+      "title": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling. ",
+      "date": "2026-12-03",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：J Thromb Haemost。作者：Gupta A, Singh K, Sheeja AP, Ganga AM, Elwakiel A, Rana R, Fatima S, Hoffmann N, Pal S, Baber R, Schwab C, Rani V, Ali S, Isermann B, Kohli S.。首次发表日期：2026-12-02。",
+      "summary": "期刊：ACS Sens。作者：Zhan C, Wen Y, Gao R, He Y, Wang X, Jin H, Lu Y, Feng Y, Yu L.。首次发表日期：2026-12-03。",
       "related": [
         {
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43126249/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43128193/"
         }
       ],
-      "url": "https://doi.org/10.1016/j.jtha.2026.10.023",
-      "score": 38,
+      "url": "https://doi.org/10.1021/acssensors.6c03670",
+      "score": 39,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
+      "new_to_edition": true
     },
     {
-      "title": "The Liver-Muscle Axis: Multitargeted Hepatokines in Skeletal Muscle Metabolism, Growth, and Clinical Disease. ",
-      "date": "2026-12-02",
-      "category": "前沿科研",
+      "title": "Genomic diversity of crimean-congo haemorrhagic fever virus and its implications for molecular diagnostics: evidence, gaps, and future priorities in Iraq. ",
+      "date": "2026-12-03",
+      "category": "分子诊断",
       "source": "Europe PMC",
-      "summary": "期刊：J Nutr Biochem。作者：Chen T, Zou Y, Wang S, Zhuang Q, Zhang S, Zhao R, Chen Y, Ding L.。首次发表日期：2026-12-02。",
+      "summary": "期刊：Folia Microbiol (Praha)。作者：Gumar AS, Atienzar AIC, Al-Mankhee AA, Barakat AM, Aladlaan AA, Khaleel RI.。首次发表日期：2026-12-03。",
       "related": [
         {
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43126332/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43130690/"
         }
       ],
-      "url": "https://doi.org/10.1016/j.jnutbio.2026.110554",
-      "score": 38,
+      "url": "https://doi.org/10.1007/s12223-026-01651-7",
+      "score": 39,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
+      "new_to_edition": true
     },
     {
-      "title": "KAT8-mediated PKM2 acetylation promotes macrophage activation and allergic airway inflammation. ",
-      "date": "2026-12-02",
+      "title": "DNA Computing and Data Storage Enabled by Nucleic Acid Amplification Technologies. ",
+      "date": "2026-12-03",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：Int Immunopharmacol。作者：Li H, Zhang Y, Zhang Y, Wang J, Zheng Z, Lin J, Feng Z, Zhang W, Huang R, Su G, Chen C, Lai T, Duan J.。首次发表日期：2026-12-02。",
+      "summary": "期刊：Small Methods。作者：Cheng J, Wang J, Li Q, Yan Q, Li J, Fan C, Wang F, Lv H.。首次发表日期：2026-12-03。",
       "related": [
         {
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43126101/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43129927/"
         }
       ],
-      "url": "https://doi.org/10.1016/j.intimp.2026.117773",
-      "score": 38,
+      "url": "https://doi.org/10.1002/smtd.71269",
+      "score": 39,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "Initiation of treatment for hepatitis C infection following a testing campaign intervention among people who inject drugs: The ETHOS Engage study. ",
-      "date": "2026-12-02",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Int J Drug Policy。作者：Nicholls W, Conway A, Valerio H, Payne J, Silk D, Marshall AD, Treloar C, Martinello M, Tillakeratne S, Amin J, Read P, Degenhardt L, Stevens A, Hayllar J, Reid D, Christmass M, Cock V, Dore GJ, Grebely J, ETHOS Engage Study Group.。首次发表日期：2026-12-02。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43126712/"
-        }
-      ],
-      "url": "https://doi.org/10.1016/j.drugpo.2026.105597",
-      "score": 38,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
+      "new_to_edition": true
     },
     {
       "title": "Eversense 365 Continuous Glucose Monitoring (CGM) System",
