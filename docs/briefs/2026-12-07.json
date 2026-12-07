@@ -1,7 +1,223 @@
 {
   "date": "2026-12-07",
-  "collected_at": "2026-12-07T02:32:34+08:00",
+  "collected_at": "2026-12-07T12:24:09+08:00",
   "items": [
+    {
+      "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Int J Biol Sci。作者：Liu S, Wan X, Li N, Yang W, Liu J, Wu S, Zhang J, Huang D, Gou Y, Wang P, Tao T, Wang H, Chen S, Tang Y, Yang C, Zhang C, Peng X, Zhang X.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43122194/"
+        }
+      ],
+      "url": "https://doi.org/10.7150/ijbs.130783",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Clinical Validation of Comprehensive Solid Tumor Profiling by Next Generation Sequencing.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Froyen G, Geerdens E, Berden S, Maes B.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43102785/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5711-9_5",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Genotyping Protocol for Identifying Genetic Risk Markers Associated with Alpha-Gal Syndrome.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Grujić J, Lilić M.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42918996/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5635-8_22",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Next-Day Salmonella spp. Detection Method Based on Real-Time PCR for Foods.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Rodríguez-Lázaro D, Alves M, Cañete-Reyes Á, Hernández M.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42867796/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5559-7_21",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Loop-Mediated Isothermal Amplification (LAMP) as a Rapid Molecular Tool for Salmonella Detection in Food.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Cañete-Reyes Á, Alves M, Rodríguez-Lázaro D.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42867795/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5559-7_20",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Molecular Epidemiology, Haematological Alterations and Phylogenetic Characterization of Hepatozoon felis in Domestic Cats From Southwestern Iran, With Observations From a Naturally Infected Queen-Offspring Pair.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Vet Med Sci。作者：Bahrami S, Eftekhar N, Mosallanejad B, Jalali SM.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123148/"
+        }
+      ],
+      "url": "https://doi.org/10.1002/vms3.71319",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "&lt;i&gt;Candida auris&lt;/i&gt; colonization or infection in the ear of four patients with chronic otitis externa: A case series and literature review.",
+      "date": "2026-12-15",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Curr Med Mycol。作者：Safari F, Aboutalebian S, Khaledian T, Nasri E, Ahmadikia K.。首次发表日期：2026-12-15。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42984733/"
+        }
+      ],
+      "url": "https://doi.org/10.22034/cmm.2025.345406.1658",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "HLA-led psoriasis diagnostics and treatment selection.",
+      "date": "2026-12-05",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Expert Rev Mol Diagn。作者：Qiu DW, Tsai TF.。首次发表日期：2026-12-05。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43142322/"
+        }
+      ],
+      "url": "https://doi.org/10.1080/14737159.2026.2774233",
+      "score": 38,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Aetiological diagnosis of pneumonia: advances, limits and unresolved questions.",
+      "date": "2026-12-05",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Expert Rev Mol Diagn。作者：Murdoch DR.。首次发表日期：2026-12-05。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43052180/"
+        }
+      ],
+      "url": "https://doi.org/10.1080/14737159.2026.2767360",
+      "score": 38,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Biomarkers 101: Intended Uses, Performance Metrics, and Clinical Interpretation.",
+      "date": "2026-12-05",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Semin Radiat Oncol。作者：Arzumanian A, Tang C, Dudzinksi SO, Rooney MK, Park RJ, Hassanzadeh CJ, Nguyen QN, Hoffman K, Vandekar S, Citrin DE, Shetty A, Song Y, Zhang P, Roy S, Tran PT, Zhao SG, Sutera P, Harrell FE, Masouel P, Patel KR.。首次发表日期：2026-12-05。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43142917/"
+        }
+      ],
+      "url": "https://doi.org/10.1016/j.semradonc.2026.151073",
+      "score": 38,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Prevalence of diabetic retinopathy and diabetic kidney disease in a multicenter Brazilian study.",
+      "date": "2026-12-05",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Diabetes Res Clin Pract。作者：Malerbi FK, Chichelero GM, do Nascimento DM, Cobas RA, Pedrosa HC, de Vasconcelos Santos DV, Melo GB, Rezende KF, de Leon EB, de Sa JR, Lauria MW, do Prado Romani FA, de Almeida-Pititto B, de Souza GF, Bahia L, Schaan BD.。首次发表日期：2026-12-05。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43143251/"
+        }
+      ],
+      "url": "https://doi.org/10.1016/j.diabres.2026.113701",
+      "score": 38,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Lot verification for point-of-care tests: a practical protocol for small studies.",
+      "date": "2026-12-04",
+      "category": "即时检测",
+      "source": "Europe PMC",
+      "summary": "期刊：Clin Biochem。作者：Musaad SMA, Markus C, Park HD, Jafri L, Hamid HA, Shaw JLV, Loh TP, APFCB Scientific Committee.。首次发表日期：2026-12-04。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139343/"
+        }
+      ],
+      "url": "https://doi.org/10.1016/j.clinbiochem.2026.111238",
+      "score": 37,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
     {
       "title": "Eversense 365 Continuous Glucose Monitoring (CGM) System",
       "date": "2026-11-20",
@@ -291,7 +507,5 @@
       "new_to_edition": false
     }
   ],
-  "unavailable": [
-    "Europe PMC"
-  ]
+  "unavailable": []
 }
