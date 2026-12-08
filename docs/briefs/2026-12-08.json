@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "collected_at": "2026-12-08T07:35:39+08:00",
+  "collected_at": "2026-12-08T16:24:27+08:00",
   "items": [
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
@@ -129,6 +129,24 @@
       "new_to_edition": false
     },
     {
+      "title": "Oropharyngeal swab-based prediction of lower respiratory tract infection and likely etiologic pathogens in hospitalized children.",
+      "date": "2026-12-07",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：J Clin Microbiol。作者：Zhou S, Shi R, Dong H, Liang W, Zhao H, Yao X, Zhao Y, Hao M, Liu Q, Song J, Li Y, Li S, Kang W-T, Xu Y, Yang Y, Liao Y, Li Q.。首次发表日期：2026-12-07。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43147099/"
+        }
+      ],
+      "url": "https://doi.org/10.1128/jcm.00443-26",
+      "score": 39,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
       "title": "STA®-Staclot® dRVV Screen and STA®-Staclot® dRVV Confirm",
       "date": "2026-11-27",
       "category": "产品动态",
@@ -141,7 +159,25 @@
       "new_to_edition": true
     },
     {
-      "title": "How I Validated and Implemented the Quantra Viscoelastic Device for Use in Pediatric Surgical Patients. ",
+      "title": "Semi-continuous monitoring of urinary electrolytes and pH to assess renal responses to acute physiological changes in acid-base and volume homeostasis: a physiology-driven perspective review.",
+      "date": "2026-12-06",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Intensive Care Med Exp。作者：Gattarello S, Grava I, Rollo E, Gallese W, Caronna M, Chiumiento C, Gazzè G, Busana M, Caironi P, Romagnoli S, Ostermann M, Quintel M, Scaramuzzo G, Spadaro S, Volta CA, Camporota L.。首次发表日期：2026-12-06。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43145237/"
+        }
+      ],
+      "url": "https://doi.org/10.1186/s40635-026-00996-0",
+      "score": 38,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "How I Validated and Implemented the Quantra Viscoelastic Device for Use in Pediatric Surgical Patients.",
       "date": "2026-12-06",
       "category": "前沿科研",
       "source": "Europe PMC",
@@ -157,42 +193,6 @@
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
       "new_to_edition": true
-    },
-    {
-      "title": "HLA-led psoriasis diagnostics and treatment selection.",
-      "date": "2026-12-05",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Expert Rev Mol Diagn。作者：Qiu DW, Tsai TF.。首次发表日期：2026-12-05。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43142322/"
-        }
-      ],
-      "url": "https://doi.org/10.1080/14737159.2026.2774233",
-      "score": 37,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "Aetiological diagnosis of pneumonia: advances, limits and unresolved questions.",
-      "date": "2026-12-05",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Expert Rev Mol Diagn。作者：Murdoch DR.。首次发表日期：2026-12-05。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43052180/"
-        }
-      ],
-      "url": "https://doi.org/10.1080/14737159.2026.2767360",
-      "score": 37,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
     },
     {
       "title": "Biomarkers 101: Intended Uses, Performance Metrics, and Clinical Interpretation.",
