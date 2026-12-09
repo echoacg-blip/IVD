@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "collected_at": "2026-12-09T05:45:11+08:00",
+  "collected_at": "2026-12-09T15:47:40+08:00",
   "items": [
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
@@ -129,43 +129,56 @@
       "new_to_edition": false
     },
     {
-      "title": "Oropharyngeal swab-based prediction of lower respiratory tract infection and likely etiologic pathogens in hospitalized children.",
-      "date": "2026-12-07",
+      "title": "Phylogenetic characterization of Porrocaecum nematode in the Critically Endangered White-rumped Vulture (Gyps bengalensis) in Nepal",
+      "date": "2026-12-08",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：J Clin Microbiol。作者：Zhou S, Shi R, Dong H, Liang W, Zhao H, Yao X, Zhao Y, Hao M, Liu Q, Song J, Li Y, Li S, Kang W-T, Xu Y, Yang Y, Liao Y, Li Q.。首次发表日期：2026-12-07。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43147099/"
-        }
-      ],
-      "url": "https://doi.org/10.1128/jcm.00443-26",
-      "score": 38,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "NF1 modulates microtubule repair and sensitivity to antibody-drug conjugates. ",
-      "date": "2026-12-07",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Nat Cancer。作者：Duso B, Messuti E, Castiglioni A, Tini G, Bonetti E, Frigè G, Ciossani G, Monzani S, Dondi A, Soriani C, Khuntsariya D, Roda N, Polazzi A, Ippolito MR, Gavilan E, Lavagnino Z, Mane E, Milani M, Bottosso M, Pagliuca M, Farfalla A, Nicolo E, Reduzzi C, Jemos C, Guerini-Rocco E, Rodighiero S, Parazzoli D, Tosoni D, Medford A, Davis A, D'amico P, Santaguida S, Cristofanill M, Braun M, Lansky Z, Scietti L, Pelicci PG, Mazzarella L.。首次发表日期：2026-12-07。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43149700/"
-        }
-      ],
-      "url": "https://doi.org/10.1038/s43018-026-01233-z",
-      "score": 38,
+      "summary": "作者：Karki B, Manandhar P, Sadaula A, Shrestha BK, Gairhe KP, Chetri M, Joshi AB, Rana DB, Chaudhary IP, Thakuri DC, Bhusal KP, Joshi JD.。首次发表日期：2026-12-08。",
+      "related": [],
+      "url": "https://doi.org/10.21203/rs.3.rs-11549210/v1",
+      "score": 39,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
       "new_to_edition": true
     },
     {
-      "title": "Leukocyte dynamics and reference values across childhood according to age, sex, body-mass-index, and puberty in healthy children. ",
+      "title": "High-performance time-resolved fluorescence immunochromatography based on monoclonal antibodies for rapid and quantitative surveillance of zoonotic avian influenza A(H5) virus.",
+      "date": "2026-12-08",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：J Vet Diagn Invest。作者：Wu H, Wang P, Fu J, Zhang J, Cheng L, Liu F, Yao H, Wu N, Wu H.。首次发表日期：2026-12-08。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152414/"
+        }
+      ],
+      "url": "https://doi.org/10.1177/10406387261510752",
+      "score": 39,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Molecular Diagnosis of Pediatric Rickettsial Infections: A Comparison Between Rickettsia typhi and non-R typhi PCR-Confirmed Cases.",
+      "date": "2026-12-08",
+      "category": "分子诊断",
+      "source": "Europe PMC",
+      "summary": "期刊：J Pediatric Infect Dis Soc。作者：Rochwerger KB, Abelson N, Yagel Y, Ajzman S, Rahamim TF, Keren-Naus A, Steinberg R, Eskira Y, Biham O, Nesher L, Greenberg D, Danino D.。首次发表日期：2026-12-08。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152766/"
+        }
+      ],
+      "url": "https://doi.org/10.1093/jpids/piag130",
+      "score": 39,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Leukocyte dynamics and reference values across childhood according to age, sex, body-mass-index, and puberty in healthy children.",
       "date": "2026-12-07",
       "category": "前沿科研",
       "source": "Europe PMC",
@@ -183,36 +196,18 @@
       "new_to_edition": true
     },
     {
-      "title": "Magnetic nanoparticle assisted lateral flow immunoassays in complex samples: immunomagnetic separation and enrichment, multimodal readout, clinical applications and challenges. ",
+      "title": "Statistical and Multivariate Classification of COVID-19 and Similar Lower-Respiratory-Tract-Infections (LRTIs) Based on a Set of Hematological Parameters.",
       "date": "2026-12-07",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：Clin Chim Acta。作者：Zhang Y, Wang J, Wu Z, Dong J.。首次发表日期：2026-12-07。",
+      "summary": "期刊：Health Sci Rep。作者：Safdari A, Bandyopadhyay D.。首次发表日期：2026-12-07。",
       "related": [
         {
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43148717/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43151528/"
         }
       ],
-      "url": "https://doi.org/10.1016/j.cca.2026.123024",
-      "score": 38,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": true
-    },
-    {
-      "title": "Adipose-Derived Mesenchymal Stem Cell Infusion Alters Circulating MicroRNA Signatures in a Phase I Trial of Diabetic Kidney Disease. ",
-      "date": "2026-12-07",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Stem Cell Rev Rep。作者：Ashiqueali SA, Seavey CE, Schneider A, Noureddine SA, Dhabhi J, Yadav H, Jain S, Elhusseiny KM, Alatta L, Aslam N, Baker LW, Chebib FT, Mao MA, Porter IE, Trautman CL, Downey LM, Yin M, Lerman LO, Zubair AC, Masternak MM, Hickson LJ.。首次发表日期：2026-12-07。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43147368/"
-        }
-      ],
-      "url": "https://doi.org/10.1007/s12015-026-11257-8",
+      "url": "https://doi.org/10.1002/hsr2.73636",
       "score": 38,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
