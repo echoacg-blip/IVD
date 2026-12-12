@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "collected_at": "2026-12-12T11:02:14+08:00",
+  "collected_at": "2026-12-12T20:24:10+08:00",
   "items": [
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
@@ -183,6 +183,19 @@
       "new_to_edition": false
     },
     {
+      "title": "Multiplex Ultra-Fast PCR for Decentralized Detection of SARS-CoV2: A Portable and Versatile Platform for Advancing Preparedness for Future Outbreaks and Pandemics",
+      "date": "2026-12-11",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "作者：Ela BS, Vall TMM, Aoun YS, Hejer S, Kaouther A, Henda T, Sondes H, Ikram G, Insaf BHA.。首次发表日期：2026-12-11。",
+      "related": [],
+      "url": "https://doi.org/10.21203/rs.3.rs-11399163/v1",
+      "score": 39,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
       "title": "CRISPR-Cas12a/RPA Platform Based on Lyophilized Reagent Beads and CLIP Technology for Rapid On-Site Detection of High-Risk HPV.",
       "date": "2026-12-11",
       "category": "前沿科研",
@@ -196,24 +209,6 @@
       ],
       "url": "https://doi.org/10.1002/smll.76801",
       "score": 39,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": true
-    },
-    {
-      "title": "Epidemiology of uveitis in Taiwan: a 19-year multicentre study.",
-      "date": "2026-12-10",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Eye (Lond)。作者：Wu PY, Kang EY, Chen WD, Chiang WY, Huang JC, Chou HD, Wang NK, Chen YH, Wu WC, Hwang YS.。首次发表日期：2026-12-10。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43167372/"
-        }
-      ],
-      "url": "https://doi.org/10.1038/s41433-026-05008-9",
-      "score": 38,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
       "new_to_edition": true
