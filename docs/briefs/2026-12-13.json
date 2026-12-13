@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "collected_at": "2026-12-13T09:48:20+08:00",
+  "collected_at": "2026-12-13T18:08:39+08:00",
   "items": [
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
@@ -507,5 +507,7 @@
       "new_to_edition": false
     }
   ],
-  "unavailable": []
+  "unavailable": [
+    "Europe PMC"
+  ]
 }
