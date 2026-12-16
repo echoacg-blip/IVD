@@ -1,7 +1,223 @@
 {
   "date": "2026-12-16",
-  "collected_at": "2026-12-16T12:39:36+08:00",
+  "collected_at": "2026-12-16T18:15:02+08:00",
   "items": [
+    {
+      "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Int J Biol Sci。作者：Liu S, Wan X, Li N, Yang W, Liu J, Wu S, Zhang J, Huang D, Gou Y, Wang P, Tao T, Wang H, Chen S, Tang Y, Yang C, Zhang C, Peng X, Zhang X.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43122194/"
+        }
+      ],
+      "url": "https://doi.org/10.7150/ijbs.130783",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Molecular and Clinical Landscape of Hepatitis E Virus: From Genome Structure to Strategies for Prevention and Control.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：J Viral Hepat。作者：Amdiyee AA, Mideksa RG, Kussia GG, Negash W, Bogale A, Bogale AM, Tessema TS.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43156244/"
+        }
+      ],
+      "url": "https://doi.org/10.1111/jvh.70286",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "At-Home Point-of-Care Urine Tenofovir Testing for Adherence Monitoring: Feasibility and Comparison With Adherence Metrics in Dried Blood Spots.",
+      "date": "2027-01-01",
+      "category": "即时检测",
+      "source": "Europe PMC",
+      "summary": "期刊：J Acquir Immune Defic Syndr。作者：Buccheri R, Spinelli MA, Saberi P, Neilands TB, Coxe S, Glidden DV, Gandhi M, Tan JY.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42804216/"
+        }
+      ],
+      "url": "https://doi.org/10.1097/qai.0000000000003953",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "World Gastroenterology Organisation Practice Guidelines.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：J Clin Gastroenterol。作者：Lee AU, Brand M, Cabrera MC, Dashdorj N, El-Kassas M, Hamid S, Jackson K, Lim JK, Spearman CW, Wang FS, Yapali S, Reau N, Pan CQ.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42816874/"
+        }
+      ],
+      "url": "https://doi.org/10.1097/mcg.0000000000002440",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Modulation of miRNAs in Breast Milk via Maternal Diet and Body Composition: a Comprehensive Review.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Nutr Rev。作者：Bozkurt ZB, Samur G.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41651460/"
+        }
+      ],
+      "url": "https://doi.org/10.1093/nutrit/nuaf289",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "Clinical Validation of Comprehensive Solid Tumor Profiling by Next Generation Sequencing.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Froyen G, Geerdens E, Berden S, Maes B.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43102785/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5711-9_5",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Genotyping Protocol for Identifying Genetic Risk Markers Associated with Alpha-Gal Syndrome.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Grujić J, Lilić M.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42918996/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5635-8_22",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Next-Day Salmonella spp. Detection Method Based on Real-Time PCR for Foods.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Rodríguez-Lázaro D, Alves M, Cañete-Reyes Á, Hernández M.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42867796/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5559-7_21",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Loop-Mediated Isothermal Amplification (LAMP) as a Rapid Molecular Tool for Salmonella Detection in Food.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Methods Mol Biol。作者：Cañete-Reyes Á, Alves M, Rodríguez-Lázaro D.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42867795/"
+        }
+      ],
+      "url": "https://doi.org/10.1007/978-1-0716-5559-7_20",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Molecular Epidemiology, Haematological Alterations and Phylogenetic Characterization of Hepatozoon felis in Domestic Cats From Southwestern Iran, With Observations From a Naturally Infected Queen-Offspring Pair.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Vet Med Sci。作者：Bahrami S, Eftekhar N, Mosallanejad B, Jalali SM.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123148/"
+        }
+      ],
+      "url": "https://doi.org/10.1002/vms3.71319",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "Skipping the Speculum: A Scoping Review of Human Papillomavirus (HPV) Self-Collection Participation and Perspectives in Australia.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Health Promot J Austr。作者：Yeung C, Tabe A, Kim L, Chan K, Hem-Lee-Forsyth S.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140194/"
+        }
+      ],
+      "url": "https://doi.org/10.1002/hpja.70288",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
+    {
+      "title": "&lt;i&gt;Candida auris&lt;/i&gt; colonization or infection in the ear of four patients with chronic otitis externa: A case series and literature review.",
+      "date": "2026-12-15",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Curr Med Mycol。作者：Safari F, Aboutalebian S, Khaledian T, Nasri E, Ahmadikia K.。首次发表日期：2026-12-15。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42984733/"
+        }
+      ],
+      "url": "https://doi.org/10.22034/cmm.2025.345406.1658",
+      "score": 39,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": false
+    },
     {
       "title": "Oncomine Dx Express Test",
       "date": "2026-12-04",
@@ -291,7 +507,5 @@
       "new_to_edition": false
     }
   ],
-  "unavailable": [
-    "Europe PMC"
-  ]
+  "unavailable": []
 }
