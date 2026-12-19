@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "collected_at": "2026-12-19T10:25:19+08:00",
+  "collected_at": "2026-12-19T23:21:53+08:00",
   "items": [
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
@@ -37,6 +37,24 @@
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
       "new_to_edition": false
+    },
+    {
+      "title": "Diagnostic Testing Strategies to Enhance Diagnosis and Treatment of Hepatitis C Virus Infection in Priority Settings in Australia: A Model-Based Cost-Effectiveness Analysis. ",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：J Viral Hepat。作者：Cheng Q, Stevens A, Cunningham EB, Gray R, Wu J, Dore GJ, Kwon JA, Martinello M, Matthews S, Marshall A, Lafferty L, Kingsland M, Causer L, Pedrana A, Sheehan Y, Hajarizadeh B, Barault M, Starr M, Fontaine G, Taylor N, Wiseman V, Grebely J, Shih STF.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43213251/"
+        }
+      ],
+      "url": "https://doi.org/10.1111/jvh.70291",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
     },
     {
       "title": "Molecular and Clinical Landscape of Hepatitis E Virus: From Genome Structure to Strategies for Prevention and Control.",
@@ -87,24 +105,6 @@
         }
       ],
       "url": "https://doi.org/10.1097/mcg.0000000000002440",
-      "score": 40,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "Modulation of miRNAs in Breast Milk via Maternal Diet and Body Composition: a Comprehensive Review.",
-      "date": "2027-01-01",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Nutr Rev。作者：Bozkurt ZB, Samur G.。首次发表日期：2027-01-01。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41651460/"
-        }
-      ],
-      "url": "https://doi.org/10.1093/nutrit/nuaf289",
       "score": 40,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
