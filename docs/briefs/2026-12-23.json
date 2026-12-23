@@ -1,7 +1,25 @@
 {
   "date": "2026-12-23",
-  "collected_at": "2026-12-23T01:23:30+08:00",
+  "collected_at": "2026-12-23T11:28:01+08:00",
   "items": [
+    {
+      "title": "Corrigendum to: Review of the cultural safety of a national Indigenous point-of-care testing program for diabetes management.",
+      "date": "2027-02-01",
+      "category": "即时检测",
+      "source": "Europe PMC",
+      "summary": "期刊：Aust J Prim Health。作者：Shephard M, O'Brien C, Burgoyne A, Croft J, Garlett T, Barancek K, Halls H, McAteer B, Motta L, Shephard A.。首次发表日期：2027-02-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223537/"
+        }
+      ],
+      "url": "https://doi.org/10.1071/py15050_co",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
     {
       "title": "Emerging roles of deep learning in cancer diagnosis, therapy, and risk prediction.",
       "date": "2027-01-01",
@@ -129,6 +147,24 @@
       "new_to_edition": false
     },
     {
+      "title": "Abstracts from the 22nd Annual Meeting of The British Association for Gynaecological Pathologists (BAGP) held in London, UK. June 4-5, 2026.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Int J Gynecol Pathol。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43222744/"
+        }
+      ],
+      "url": "https://doi.org/10.1097/pgp.0000000000001230",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
       "title": "Clinical Validation of Comprehensive Solid Tumor Profiling by Next Generation Sequencing.",
       "date": "2027-01-01",
       "category": "前沿科研",
@@ -141,42 +177,6 @@
         }
       ],
       "url": "https://doi.org/10.1007/978-1-0716-5711-9_5",
-      "score": 40,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "Genotyping Protocol for Identifying Genetic Risk Markers Associated with Alpha-Gal Syndrome.",
-      "date": "2027-01-01",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Methods Mol Biol。作者：Grujić J, Lilić M.。首次发表日期：2027-01-01。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42918996/"
-        }
-      ],
-      "url": "https://doi.org/10.1007/978-1-0716-5635-8_22",
-      "score": 40,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "Next-Day Salmonella spp. Detection Method Based on Real-Time PCR for Foods.",
-      "date": "2027-01-01",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Methods Mol Biol。作者：Rodríguez-Lázaro D, Alves M, Cañete-Reyes Á, Hernández M.。首次发表日期：2027-01-01。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42867796/"
-        }
-      ],
-      "url": "https://doi.org/10.1007/978-1-0716-5559-7_21",
       "score": 40,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
