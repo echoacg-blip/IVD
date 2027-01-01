@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "collected_at": "2027-01-01T01:42:33+08:00",
+  "collected_at": "2027-01-01T11:53:12+08:00",
   "items": [
     {
       "title": "Corrigendum to: Review of the cultural safety of a national Indigenous point-of-care testing program for diabetes management.",
@@ -93,24 +93,6 @@
       "new_to_edition": false
     },
     {
-      "title": "Real-World Effectiveness and Safety of Coblopasvir Plus Sofosbuvir for Chronic Hepatitis C: A Prospective Observational Study in South China.",
-      "date": "2027-01-01",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：J Viral Hepat。作者：Li B, Lu A, Deng A, Tan Y, Chen B, Lin L, Liu S, Xie Z, Guan Y, Li J.。首次发表日期：2027-01-01。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43188681/"
-        }
-      ],
-      "url": "https://doi.org/10.1111/jvh.70292",
-      "score": 40,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
       "title": "Diagnostic Testing Strategies to Enhance Diagnosis and Treatment of Hepatitis C Virus Infection in Priority Settings in Australia: A Model-Based Cost-Effectiveness Analysis.",
       "date": "2027-01-01",
       "category": "前沿科研",
@@ -129,22 +111,58 @@
       "new_to_edition": false
     },
     {
-      "title": "Molecular and Clinical Landscape of Hepatitis E Virus: From Genome Structure to Strategies for Prevention and Control.",
+      "title": "Circulating miR-371a-3p Quantification for Malignant Germ Cell Tumour Detection: Use of the TaqMan Standard/Classic Methodology, Not the Fast/Advanced System, Critical for Optimal Assay Sensitivity. ",
       "date": "2027-01-01",
       "category": "前沿科研",
       "source": "Europe PMC",
-      "summary": "期刊：J Viral Hepat。作者：Amdiyee AA, Mideksa RG, Kussia GG, Negash W, Bogale A, Bogale AM, Tessema TS.。首次发表日期：2027-01-01。",
+      "summary": "期刊：Andrology。作者：Ritzmann TA, Chapman RJ, Caprari S, Lomonosov M, Burr T, Burge SW, Hubank M, Coleman N, Anand S, Scarpini CG, Murray MJ.。首次发表日期：2027-01-01。",
       "related": [
         {
           "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43156244/"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43262496/"
         }
       ],
-      "url": "https://doi.org/10.1111/jvh.70286",
+      "url": "https://doi.org/10.1111/andr.70479",
       "score": 40,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
+      "new_to_edition": true
+    },
+    {
+      "title": "Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Mol Ecol Resour。作者：Riisgaard-Jensen M, Villanelo SAR, Andersen KS, Kirkegaard R, Hansen SH, Jiang C, Stefansen AV, Thomsen JHD, Nielsen PH, Dueholm MKD.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261635/"
+        }
+      ],
+      "url": "https://doi.org/10.1111/1755-0998.70254",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
+    },
+    {
+      "title": "From Toxin Confirmation to Contamination Source Tracing: Rapid Detection Strategies for Burkholderia gladioli pathovar cocovenenans.",
+      "date": "2027-01-01",
+      "category": "前沿科研",
+      "source": "Europe PMC",
+      "summary": "期刊：Compr Rev Food Sci Food Saf。作者：Sun Y, Hao D, Niu C, Zhao B, Niu Y, Wang Y, Xu Y.。首次发表日期：2027-01-01。",
+      "related": [
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43261700/"
+        }
+      ],
+      "url": "https://doi.org/10.1111/1541-4337.70763",
+      "score": 40,
+      "reason": "科研文献索引 · 近一周发布",
+      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
+      "new_to_edition": true
     },
     {
       "title": "Abstracts from the 22nd Annual Meeting of The British Association for Gynaecological Pathologists (BAGP) held in London, UK. June 4-5, 2026.",
@@ -159,24 +177,6 @@
         }
       ],
       "url": "https://doi.org/10.1097/pgp.0000000000001230",
-      "score": 40,
-      "reason": "科研文献索引 · 近一周发布",
-      "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
-      "new_to_edition": false
-    },
-    {
-      "title": "Skipping the Speculum: A Scoping Review of Human Papillomavirus (HPV) Self-Collection Participation and Perspectives in Australia.",
-      "date": "2027-01-01",
-      "category": "前沿科研",
-      "source": "Europe PMC",
-      "summary": "期刊：Health Promot J Austr。作者：Yeung C, Tabe A, Kim L, Chan K, Hem-Lee-Forsyth S.。首次发表日期：2027-01-01。",
-      "related": [
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43140194/"
-        }
-      ],
-      "url": "https://doi.org/10.1002/hpja.70288",
       "score": 40,
       "reason": "科研文献索引 · 近一周发布",
       "reading_note": "阅读原文时可先看研究人群、对照方法和验证范围，判断结论是否适用于你的应用场景。",
@@ -201,7 +201,7 @@
       "new_to_edition": false
     },
     {
-      "title": "A Wash-Free Cationic AIE Probe Bearing Dual Triphenylphosphonium Units for Mitochondria-Disrupted Fungal Theranostics. ",
+      "title": "A Wash-Free Cationic AIE Probe Bearing Dual Triphenylphosphonium Units for Mitochondria-Disrupted Fungal Theranostics.",
       "date": "2027-01-01",
       "category": "前沿科研",
       "source": "Europe PMC",
